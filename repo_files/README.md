@@ -33,7 +33,7 @@
 
 ## 💻 运行环境与兼容性说明
 
-- **主力实测稳定运行**：MHGU 编译版（安卓 Xth 启动器 / PC 编译版）。
+- **主力实测稳定运行**：MHGU 编译版（安卓 Xth 启动器 / PC MHGURecomp 编译版，含 0.2.4.0 及新版 / 安卓移植版 MHGUXX-Relink）。
 - **尝试性适配（欢迎实测反馈）**：Switch 真机 / Yuzu / Ryujinx。
   - 本版本已按 Forge 2.0.0 规范消除只读段重定位（`DT_TEXTREL: False`），并对编译版专属接口采用弱符号兼容；因个人测试条件有限，非常欢迎使用真机、Yuzu、Ryujinx 的猎人在 [Issues](../../issues) 反馈实测情况！
 
@@ -41,7 +41,7 @@
 
 ## 📦 安装方法
 
-1. 前往右侧 **[Releases](../../releases)** 下载最新压缩包 `MHGU_Better_Monster_HP_v1.1.zip` 并解压。
+1. 前往右侧 **[Releases](../../releases)** 下载最新压缩包 `MHGU_Better_Monster_HP_v1.1.1.zip` 并解压。
 2. 根据你的运行环境放置插件文件 `hp_overlay_rs.nro`：
    - **编译版（安卓 Xth / PC 编译版）**：
      直接将解压后的 `MHGU_HP_OVERLAY` 文件夹放进启动器的 `mods` 目录并启用即可（路径结构：`MHGU_HP_OVERLAY/romfs/nativeNX/plugins/hp_overlay_rs.nro`）。
