@@ -4,7 +4,7 @@
 > 集 **大型怪动态血条 · 5 种异常与骑乘动态蓄值 · 联机客机蓄值同步 · 游戏原版可捕获提示 · 双怪独立排布 · 全触屏悬浮配置面板** 于一体。
 
 <p align="center">
-  <img src="docs/preview.png" alt="MHGU 更好的怪物血条 v1.1" width="420" />
+  <img src="docs/preview.png" alt="MHGU 更好的怪物血条 v1.1" width="720" />
 </p>
 
 ---
